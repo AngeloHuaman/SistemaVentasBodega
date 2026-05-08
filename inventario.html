@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventario Completo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="actualizarIU()">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">BODEGA PRO</a>
+            <div class="navbar-nav ms-auto">
+                <a class="btn btn-light" href="sistema.html">VOLVER A VENTAS</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container py-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="fw-bold">Stock General</h2>
+            <a href="reportes.html" class="btn btn-dark">GENERAR REPORTE</a>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-7">
+                <div class="card p-3 shadow-sm">
+                    <table class="table align-middle">
+                        <thead class="table-dark">
+                            <tr><th>Imagen</th><th>Producto</th><th>Precio</th><th>Stock</th></tr>
+                        </thead>
+                        <tbody id="tabla-datos"></tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="col-lg-5">
+                <div class="card p-4 shadow-sm">
+                    <h5 class="fw-bold mb-4">Análisis Visual</h5>
+                    <canvas id="graficaBodega"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
